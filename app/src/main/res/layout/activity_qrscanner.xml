@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.camera.view.PreviewView
+        android:id="@+id/qrPreview"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+
+    <TextView
+        android:id="@+id/qrResultText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="22sp"
+        android:background="#66000000"
+        android:textColor="@android:color/white"
+        android:padding="10dp"
+        android:layout_gravity="bottom"/>
+
+
+    <Button
+        android:id="@+id/btnVoiceQR"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🎙 Voice"
+        android:layout_gravity="center"
+        android:padding="10dp"
+        android:layout_marginTop="12dp"/>
+
+
+    <TextView
+        android:id="@+id/qrResultText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Scan a QR Code"
+        android:textColor="@android:color/white"
+        android:textSize="20sp"
+        android:background="#66000000"
+        android:padding="16dp"
+        android:layout_gravity="bottom"
+        android:gravity="center" />
+
+</FrameLayout>

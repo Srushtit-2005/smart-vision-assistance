@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#222222">
+
+    <Button
+        android:id="@+id/btnOcr"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="READ TEXT (OCR)"
+        android:textSize="20sp"
+        android:padding="16dp"
+        android:layout_marginBottom="20dp" />
+
+    <Button
+        android:id="@+id/btnObject"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="OBJECT DETECTION"
+        android:textSize="20sp"
+        android:padding="16dp"
+        android:layout_marginBottom="20dp" />
+
+    <Button
+        android:id="@+id/btnCurrency"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="CURRENCY DETECTION"
+        android:textSize="20sp"
+        android:padding="16dp"
+        android:layout_marginBottom="40dp" />
+
+    <Button
+        android:id="@+id/voiceButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🎙 VOICE COMMAND"
+        android:layout_marginBottom="20dp" />
+
+    <Button
+        android:id="@+id/qrButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="📷 SCAN QR" />
+
+</LinearLayout>
